@@ -47,6 +47,8 @@ Workers Builds (Cloudflare dashboard, Workers & Pages, Create, Import a reposito
 
 `NEXT_PUBLIC_SITE_URL` must be set before the first production build: canonicals, the sitemap, robots and structured data are built from it and fall back to `http://localhost:3000`.
 
+Live setup (7 Dec 2026): Worker `jk-advisory` in the SPL Cloudflare account, built by Workers Builds from `main` with `NEXT_PUBLIC_SITE_URL=https://jkadvisory.co.in`; custom domain `jkadvisory.co.in`; `www` redirects to the apex with a zone Redirect Rule; Always Use HTTPS, SSL Full (strict), minimum TLS 1.2, DNSSEC on. SPF `-all` and DMARC `reject` stay until a mail sender is added. Temporary address: `jk-advisory.spl-account.workers.dev`.
+
 Custom domain: add the domain to Cloudflare as a zone, point the registrar's nameservers at Cloudflare, then add the apex and `www` under the Worker's Settings, Domains & Routes (or uncomment `routes` in `wrangler.jsonc`). Redirect `www` to the apex with a Redirect Rule so there is one canonical host.
 
 Set `TURNSTILE_SECRET_KEY` before the forms go live. Without it the forms skip the spam check, and the contact form's acknowledgement email can then be sent to any address a bot enters.
