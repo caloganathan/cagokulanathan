@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import { GeneralDisclaimer } from "@/components/general-disclaimer";
 
 export function Reviewed({ sources }: { sources?: { label: string; href: string }[] }) {
   return (
@@ -7,6 +8,7 @@ export function Reviewed({ sources }: { sources?: { label: string; href: string 
       <p className="mt-1 text-[var(--muted)]">
         Registration and certification decisions rest with the competent authority. This page is technical guidance, not legal advice.
       </p>
+      <GeneralDisclaimer className="mt-1 text-[var(--muted)]" />
       {sources && sources.length > 0 ? (
         <ul className="mt-3 space-y-1">
           {sources.map((source) => (

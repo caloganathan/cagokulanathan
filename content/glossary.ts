@@ -117,7 +117,7 @@ export const glossary: Term[] = [
     slug: "nabl",
     term: "NABL",
     definition:
-      "The National Accreditation Board for Testing and Calibration Laboratories. Testing-lab accreditation in this field is generally discussed against ISO/IEC 17025. ISO 15189 is a medical-laboratory standard and is not an agri-biologicals accreditation.",
+      "The National Accreditation Board for Testing and Calibration Laboratories. Testing-lab accreditation in this field is generally discussed against ISO/IEC 17025.",
   },
   {
     slug: "shelf-life",

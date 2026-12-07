@@ -148,7 +148,7 @@ export const insights: InsightMeta[] = [
     title: "Building a QC lab for a biologicals plant",
     metaTitle: "QC lab for a biologicals plant",
     metaDescription:
-      "Equipment, SOPs and the accreditation path for a biologicals QC lab. ISO 15189 is not the agri-lab standard.",
+      "Equipment, SOPs and the accreditation path for a biologicals QC lab.",
     dek: "What to buy, what to write down, and which accreditation conversation is the right one.",
     dateLabel: "27 Oct 2026",
     dateIso: "2026-10-27",

@@ -207,7 +207,7 @@ export default function HomePage() {
         <div>
           <h2 className="font-serif text-2xl md:text-3xl">A small team, by design</h2>
           <p className="measure mt-3 text-[var(--muted)]">
-            JK Advisory was founded by Dr. Gokulanathan A., a biotechnologist trained at Bharathiar University, Ph.D. 2015. For more than eleven years, including 2022–2025 in South Korea, he has worked across research benches and fermentation plants on the organisms that become biopesticides, biofertilisers and related biological inputs. He is a certified ISO 15189 internal auditor (2020), and we apply that quality-management discipline to agri-biologicals laboratories. It is not, by itself, an agricultural accreditation. We are a tiny, founder-driven team, so the founder is on your problem and the people who scope it are the people who do the work. No juniors, no hand-offs.
+            JK Advisory was founded by Dr. Gokulanathan A., a biotechnologist trained at Bharathiar University, Ph.D. 2015. For more than eleven years, including 2022–2025 in South Korea, he has worked across research benches and fermentation plants on the organisms that become biopesticides, biofertilisers and related biological inputs. He is a certified ISO 15189 internal auditor (2020), and we apply that quality-management discipline to agri-biologicals laboratories. We are a tiny, founder-driven team, so the founder is on your problem and the people who scope it are the people who do the work. No juniors, no hand-offs.
           </p>
           <Link className="mt-3 inline-block font-semibold text-[var(--link)]" href="/about">
             The longer story

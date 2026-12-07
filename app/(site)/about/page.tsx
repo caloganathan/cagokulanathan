@@ -58,7 +58,7 @@ export default function AboutPage() {
         {phd ? <li>{phd}</li> : null}
         {exp ? <li>{exp}</li> : null}
         {korea ? <li>{korea}</li> : null}
-        {iso ? <li>{iso}. This is a medical-laboratory auditor credential. It is not an agricultural product standard.</li> : null}
+        {iso ? <li>{iso}.</li> : null}
       </ul>
       <h2 className="mt-8 font-serif text-xl md:text-2xl">Today</h2>
       <p className="mt-2 text-[var(--muted)]">

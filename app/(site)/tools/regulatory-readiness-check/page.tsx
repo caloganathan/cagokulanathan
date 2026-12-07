@@ -1,3 +1,4 @@
+import { GeneralDisclaimer } from "@/components/general-disclaimer";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ReadinessTool } from "@/components/tools/readiness-tool";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -25,6 +26,7 @@ export default function ReadinessPage() {
       <div className="mt-6">
         <ReadinessTool />
       </div>
+      <GeneralDisclaimer className="mt-6 text-sm text-[var(--muted)]" />
     </div>
   );
 }
