@@ -8,7 +8,7 @@ import { waHref, whatsappConfigured } from "@/lib/whatsapp";
 export const metadata = pageMetadata({
   title: "Contact Dr. Gokul",
   description:
-    "Write to Dr. Gokulanathan in Coimbatore. Reply within one working day (IST). WhatsApp, email and booking when those channels are configured.",
+    "Write to Dr. Gokulanathan in Coimbatore. Reply within 24 hours (IST). WhatsApp, email and booking when those channels are configured.",
   path: "/contact",
 });
 
@@ -23,7 +23,7 @@ export default function ContactPage() {
         <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]} />
         <h1 className="mt-4 font-serif text-3xl md:text-4xl">Contact</h1>
         <p className="mt-4 text-[var(--muted)]">
-          Reply within one working day (IST). No sales team. An NDA is available before you share details.
+          Reply within 24 hours (IST). No sales team. An NDA is available before you share details.
         </p>
         <div className="mt-6">
           <ContactForm />

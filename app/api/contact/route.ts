@@ -5,6 +5,21 @@ import { contactSchema } from "@/lib/validators";
 
 export const dynamic = "force-dynamic";
 
+const acknowledgement = [
+  "Hello there!",
+  "",
+  "Thank you for reaching out to JK Advisory. We acknowledge that we have received your message and noted the contents. We shall respond to you within 24 hours (IST).",
+  "",
+  "Best regards,",
+  "JK Advisory Team",
+].join("\n");
+
+const acknowledgementHtml = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#0e1a14">
+<p>Hello there!</p>
+<p>Thank you for reaching out to JK Advisory. We acknowledge that we have received your message and noted the contents. We shall respond to you within 24 hours (IST).</p>
+<p>Best regards,<br>JK Advisory Team</p>
+</div>`;
+
 export async function POST(request: Request) {
   const json = await request.json().catch(() => null);
   const parsed = contactSchema.safeParse(json);
@@ -56,9 +71,10 @@ export async function POST(request: Request) {
     from,
     to: parsed.data.email,
     replyTo: to,
-    subject: "We have your note — JK Advisory",
-    text: "Thank you. We reply within one working day (IST). This is an automatic note so you know the message arrived. — The JK Advisory team",
+    subject: "Thank you for contacting JK Advisory",
+    text: acknowledgement,
+    html: acknowledgementHtml,
   });
 
-  return NextResponse.json({ message: "Sent. We reply within one working day (IST)." });
+  return NextResponse.json({ message: "Thank you. Your enquiry has reached JK Advisory. We shall respond within 24 hours (IST)." });
 }

@@ -5,7 +5,7 @@ import { waHref } from "@/lib/whatsapp";
 export function CtaBand({
   prefill,
   pageTitle,
-  title = "Tell us your bottleneck. We reply within one working day.",
+  title = "Tell us your bottleneck. We reply within 24 hours.",
 }: {
   prefill: string;
   pageTitle: string;
