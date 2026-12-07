@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/content/site";
 import { claimText } from "@/content/claims";
+import { GeneralDisclaimer } from "@/components/general-disclaimer";
 
 export function Footer() {
   const iso = claimText("iso15189");
@@ -14,7 +15,7 @@ export function Footer() {
             {site.founder}, {site.title}. Based in {site.city}, {site.state}. A service-area practice across India.
           </p>
           <p className="mt-3 text-sm text-[var(--muted)]">
-            {phd}. {iso}. ISO 15189 is a medical-laboratory standard. It is not an agri-biologicals accreditation.
+            {phd}. {iso}.
           </p>
           {site.email ? (
             <p className="mt-3">
@@ -49,7 +50,10 @@ export function Footer() {
       </div>
       <div className="border-t border-[var(--line)] py-4 text-sm text-[var(--muted)] md:pb-20">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 md:flex-row md:justify-between">
-          <p>Information on this site is general technical and regulatory guidance, not legal advice.</p>
+          <div className="space-y-1">
+            <GeneralDisclaimer />
+            <p>Information on this site is general technical and regulatory guidance, not legal advice.</p>
+          </div>
           <p>Regulatory content last reviewed {site.lastReviewedRegulatory}.</p>
         </div>
         <p className="mx-auto mt-3 max-w-6xl px-4">

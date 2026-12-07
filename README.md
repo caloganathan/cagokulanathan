@@ -26,6 +26,31 @@ After a production build, this must print nothing:
 grep -ri placeholder .next out || true
 ```
 
+## Deploy on Cloudflare Workers
+
+The site runs on Cloudflare Workers through `@opennextjs/cloudflare` (`wrangler.jsonc`, `open-next.config.ts`). Pages are prerendered and served from static assets; `/api/contact`, `/api/careers`, `/api/lead-magnet` and `/og` run per request.
+
+```bash
+npm run cf:preview   # build and run in the local Workers runtime
+npm run cf:deploy    # build and deploy (needs wrangler login or CLOUDFLARE_API_TOKEN)
+```
+
+Workers Builds (Cloudflare dashboard, Workers & Pages, Create, Import a repository):
+
+| Setting | Value |
+|---|---|
+| Production branch | `main` |
+| Build command | `npm ci && npm run lint && npm run typecheck && npm test && npx opennextjs-cloudflare build` |
+| Deploy command | `npx opennextjs-cloudflare deploy` |
+| Build variables (read at build time) | `NEXT_PUBLIC_SITE_URL` (the final `https://` domain, no trailing slash), `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_WHATSAPP_E164`, `NEXT_PUBLIC_CALENDLY_URL`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `NEXT_PUBLIC_GA4_ID` and `NEXT_PUBLIC_MAP_EMBED_URL` only once confirmed |
+| Worker secrets (runtime) | `RESEND_API_KEY`, `RESEND_FROM`, `TURNSTILE_SECRET_KEY`, `CAREERS_TO_EMAIL` |
+
+`NEXT_PUBLIC_SITE_URL` must be set before the first production build: canonicals, the sitemap, robots and structured data are built from it and fall back to `http://localhost:3000`.
+
+Custom domain: add the domain to Cloudflare as a zone, point the registrar's nameservers at Cloudflare, then add the apex and `www` under the Worker's Settings, Domains & Routes (or uncomment `routes` in `wrangler.jsonc`). Redirect `www` to the apex with a Redirect Rule so there is one canonical host.
+
+Set `TURNSTILE_SECRET_KEY` before the forms go live. Without it the forms skip the spam check, and the contact form's acknowledgement email can then be sent to any address a bot enters.
+
 ## Quarterly regulatory review
 
 Review regulatory pages on the first Monday of each quarter. Update `site.lastReviewedRegulatory` only after the primary sources (PIB, agriwelfare.gov.in, ppqs.gov.in, caa.gov.in, egazette.gov.in) have been re-read. The draft Pesticides Management Bill, 2025 must stay labelled as proposed until it is enacted.

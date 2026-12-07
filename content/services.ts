@@ -434,9 +434,9 @@ export const services: Service[] = [
     h1: "Biologicals QC lab setup and accreditation readiness",
     metaTitle: "Biologicals QC lab setup and NABL readiness",
     metaDescription:
-      "QC lab design, test SOPs and quality-system support for biologicals plants preparing for ISO/IEC 17025. ISO 15189 is not an agri-lab standard.",
+      "QC lab design, test SOPs and quality-system support for biologicals plants preparing for ISO/IEC 17025.",
     answer:
-      "We set up and tighten QC for biologicals plants: lab layout, the equipment list, and SOPs for CFU, purity, contaminants, moisture and shelf life. We also prepare the quality system for NABL accreditation under ISO/IEC 17025, including internal audit and help closing non-conformities. Our founder, Dr. Gokulanathan, is a certified ISO 15189 internal auditor. That is a medical-laboratory standard. We apply the auditor's discipline to agri-biologicals labs. We do not claim ISO 15189 is an agricultural accreditation.",
+      "We set up and tighten QC for biologicals plants: lab layout, the equipment list, and SOPs for CFU, purity, contaminants, moisture and shelf life. We also prepare the quality system for NABL accreditation under ISO/IEC 17025, including internal audit and help closing non-conformities. Our founder, Dr. Gokulanathan, is a certified ISO 15189 internal auditor, and we apply that auditor's discipline to agri-biologicals labs.",
     problemLine: "The plant is scaling faster than the lab that is supposed to release it.",
     outcomes: [
       "A lab list matched to the tests you must release on",
@@ -470,11 +470,6 @@ export const services: Service[] = [
     proofClaimIds: ["iso15189"],
     sources: [sources.pibPmb, sources.ppqs],
     faqs: [
-      {
-        question: "Is ISO 15189 the accreditation for an agri-biologicals lab?",
-        answer:
-          "No. ISO 15189 is a medical-laboratory standard. Our founder holds an internal-auditor certificate in it from 2020, and we use that discipline on biologicals labs. Accreditation for a testing lab that serves this industry is generally discussed under ISO/IEC 17025 and NABL. Do not print ISO 15189 on an agricultural product as if it were the product standard.",
-      },
       {
         question: "What QC tests should a biopesticide manufacturer run?",
         answer:

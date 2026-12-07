@@ -7,3 +7,9 @@ out
 *.log
 tsconfig.tsbuildinfo
 .DS_Store
+
+# cloudflare
+/.open-next/
+/.wrangler/
+.dev.vars*
+!.dev.vars.example

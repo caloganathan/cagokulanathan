@@ -1,3 +1,4 @@
+import { GeneralDisclaimer } from "@/components/general-disclaimer";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { BatchTool } from "@/components/tools/batch-tool";
 import { pageMetadata } from "@/lib/seo/metadata";
@@ -25,6 +26,7 @@ export default function BatchPage() {
       <div className="mt-6">
         <BatchTool />
       </div>
+      <GeneralDisclaimer className="mt-6 text-sm text-[var(--muted)]" />
     </div>
   );
 }
