@@ -20,6 +20,7 @@ export const leadSchema = z.object({
   magnet: z.enum(["schedule-vi-dossier-checklist", "fermentation-contamination-checklist"]),
   consent: z.literal("on"),
   website: z.string().optional().default(""),
+  turnstileToken: z.string().optional().default(""),
 });
 
 export const careerTracks = {

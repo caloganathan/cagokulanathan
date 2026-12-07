@@ -4,7 +4,7 @@ import { useState, useSyncExternalStore } from "react";
 import { segments } from "@/content/segments";
 import { track } from "@/lib/analytics";
 import { site } from "@/content/site";
-import { Turnstile } from "@/components/turnstile";
+import { Turnstile, resetTurnstile } from "@/components/turnstile";
 
 const states = [
   "Tamil Nadu",
@@ -35,7 +35,8 @@ export function ContactForm() {
       onSubmit={async (event) => {
         event.preventDefault();
         setStatus("sending");
-        const form = new FormData(event.currentTarget);
+        const formElement = event.currentTarget;
+        const form = new FormData(formElement);
         const payload: Record<string, FormDataEntryValue> = Object.fromEntries(
           form.entries(),
         );
@@ -45,7 +46,8 @@ export function ContactForm() {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload),
         });
-        const body = (await response.json()) as { message?: string };
+        const body = (await response.json().catch(() => ({}))) as { message?: string };
+        resetTurnstile();
         if (!response.ok) {
           setStatus("error");
           setMessage(body.message || "The message could not be sent.");
@@ -54,7 +56,7 @@ export function ContactForm() {
         setStatus("sent");
         setMessage(body.message || "Received.");
         track("form_submit", { segment: String(payload.segment || "") });
-        event.currentTarget.reset();
+        formElement.reset();
       }}
     >
       <input

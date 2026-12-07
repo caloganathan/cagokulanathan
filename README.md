@@ -43,7 +43,7 @@ Workers Builds (Cloudflare dashboard, Workers & Pages, Create, Import a reposito
 | Build command | `npm ci && npm run lint && npm run typecheck && npm test && npx opennextjs-cloudflare build` |
 | Deploy command | `npx opennextjs-cloudflare deploy` |
 | Build variables (read at build time) | `NEXT_PUBLIC_SITE_URL` (the final `https://` domain, no trailing slash), `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_WHATSAPP_E164`, `NEXT_PUBLIC_CALENDLY_URL`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `NEXT_PUBLIC_GA4_ID` and `NEXT_PUBLIC_MAP_EMBED_URL` only once confirmed |
-| Worker secrets (runtime) | `RESEND_API_KEY`, `RESEND_FROM`, `TURNSTILE_SECRET_KEY`, `CAREERS_TO_EMAIL` |
+| Worker secrets (runtime) | `RESEND_API_KEY`, `RESEND_FROM`, `TURNSTILE_SECRET_KEY`, `CONTACT_TO_EMAIL` (enquiry inbox, kept off the public site), `CAREERS_TO_EMAIL` (optional). Store `RESEND_FROM` and the inbox addresses as secrets too: plain-text dashboard variables are removed by `wrangler deploy` |
 
 `NEXT_PUBLIC_SITE_URL` must be set before the first production build: canonicals, the sitemap, robots and structured data are built from it and fall back to `http://localhost:3000`.
 
