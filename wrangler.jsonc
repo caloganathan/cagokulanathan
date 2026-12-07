@@ -7,8 +7,8 @@
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "jk-advisory" }],
   "observability": { "enabled": true },
-  // Custom domain: add once the domain is on Cloudflare, e.g.
-  // "routes": [{ "pattern": "example.com", "custom_domain": true }, { "pattern": "www.example.com", "custom_domain": true }],
+  // www.jkadvisory.co.in is not a Worker route: a zone Redirect Rule sends it to the apex (301).
+  "routes": [{ "pattern": "jkadvisory.co.in", "custom_domain": true }],
   "workers_dev": true,
   "preview_urls": true
 }
