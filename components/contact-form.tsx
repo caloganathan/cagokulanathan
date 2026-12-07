@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { CircleCheck } from "lucide-react";
 import { segments } from "@/content/segments";
 import { track } from "@/lib/analytics";
 import { site } from "@/content/site";
@@ -28,6 +29,50 @@ export function ContactForm() {
   );
   const [problem, setProblem] = useState<string | null>(null);
   const problemValue = problem ?? prefill;
+  const [sentTo, setSentTo] = useState("");
+  const thanks = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (status === "sent" && thanks.current) {
+      thanks.current.focus();
+      thanks.current.scrollIntoView({ block: "center", behavior: "smooth" });
+    }
+  }, [status]);
+
+  if (status === "sent") {
+    return (
+      <div
+        ref={thanks}
+        tabIndex={-1}
+        role="status"
+        aria-live="polite"
+        className="rounded-3xl border border-[var(--line)] bg-[var(--surface)] p-8 outline-none md:p-10"
+      >
+        <CircleCheck aria-hidden className="size-10 text-[var(--forest)]" strokeWidth={1.5} />
+        <h2 className="mt-4 font-serif text-2xl md:text-3xl">Thank you for reaching out.</h2>
+        <p className="mt-3 text-[var(--muted)]">
+          Your enquiry has reached JK Advisory, and we have noted the details you shared. We shall respond within 24 hours (IST).
+        </p>
+        {sentTo ? (
+          <p className="mt-3 text-[var(--muted)]">
+            A confirmation has been sent to <span className="font-semibold text-[var(--ink)]">{sentTo}</span>. If it is not in your inbox, please check the spam folder.
+          </p>
+        ) : null}
+        <button
+          type="button"
+          className="mt-6 min-h-11 rounded-full border border-[var(--forest)] px-5 font-semibold text-[var(--forest)]"
+          onClick={() => {
+            setStatus("idle");
+            setMessage("");
+            setProblem(null);
+            setSentTo("");
+          }}
+        >
+          Send another enquiry
+        </button>
+      </div>
+    );
+  }
 
   return (
     <form
@@ -53,6 +98,7 @@ export function ContactForm() {
           setMessage(body.message || "The message could not be sent.");
           return;
         }
+        setSentTo(String(payload.email || ""));
         setStatus("sent");
         setMessage(body.message || "Received.");
         track("form_submit", { segment: String(payload.segment || "") });
@@ -169,7 +215,11 @@ export function ContactForm() {
       >
         {status === "sending" ? "Sending" : "Send to Dr. Gokul"}
       </button>
-      {message ? <p role="status">{message}</p> : null}
+      {message && status === "error" ? (
+        <p role="alert" className="rounded-xl border border-[var(--line)] px-3 py-2 text-sm">
+          {message}
+        </p>
+      ) : null}
     </form>
   );
 }
