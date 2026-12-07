@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-import { Turnstile } from "@/components/turnstile";
+import { Turnstile, resetTurnstile } from "@/components/turnstile";
 import { careerTracks } from "@/content/careers";
 import { site } from "@/content/site";
 import { track } from "@/lib/analytics";
@@ -47,7 +47,8 @@ export function CareersForm() {
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(payload),
           });
-          const body = (await response.json()) as { message?: string };
+          const body = (await response.json().catch(() => ({}))) as { message?: string };
+          resetTurnstile();
           if (!response.ok) {
             setStatus("error");
             setMessage(body.message || "The application could not be sent.");
@@ -57,6 +58,7 @@ export function CareersForm() {
           setMessage(body.message || "Received.");
           track("form_submit", { segment: `careers-${String(payload.track)}` });
         } catch {
+          resetTurnstile();
           setStatus("error");
           setMessage("The application could not be sent. Please check your connection and try again.");
         }

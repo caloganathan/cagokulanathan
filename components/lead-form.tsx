@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { Turnstile, resetTurnstile } from "@/components/turnstile";
+import { site } from "@/content/site";
 import { track } from "@/lib/analytics";
 
 export function LeadForm({ magnet }: { magnet: string }) {
@@ -12,13 +14,15 @@ export function LeadForm({ magnet }: { magnet: string }) {
         event.preventDefault();
         const form = new FormData(event.currentTarget);
         const payload = Object.fromEntries(form.entries());
+        const turnstileToken = String(form.get("cf-turnstile-response") ?? "");
         const response = await fetch("/api/lead-magnet", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ...payload, magnet }),
+          body: JSON.stringify({ ...payload, magnet, turnstileToken }),
         });
+        resetTurnstile();
         if (!response.ok) {
-          const body = (await response.json()) as { message?: string };
+          const body = (await response.json().catch(() => ({}))) as { message?: string };
           setMessage(body.message || "The checklist could not be prepared.");
           return;
         }
@@ -46,6 +50,7 @@ export function LeadForm({ magnet }: { magnet: string }) {
         <input required type="checkbox" name="consent" className="mt-1 size-4" />
         <span>I consent to JK Advisory emailing this checklist and a single follow-up about the topic. I can ask for the address to be deleted.</span>
       </label>
+      <Turnstile siteKey={site.turnstileSiteKey} />
       <button className="min-h-11 rounded-full bg-[var(--forest)] px-4 font-semibold text-white">Download the checklist</button>
       {message ? <p role="status">{message}</p> : null}
     </form>

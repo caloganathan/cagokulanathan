@@ -1,19 +1,9 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
-import { site } from "@/content/site";
+import { enquiryInbox, turnstileOk } from "@/lib/turnstile";
 import { careerSchema, careerTracks } from "@/lib/validators";
 
 export const dynamic = "force-dynamic";
-
-async function turnstileOk(token: string) {
-  const secret = process.env.TURNSTILE_SECRET_KEY;
-  if (!secret) return true;
-  if (!token) return false;
-  const body = new URLSearchParams({ secret, response: token });
-  const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body });
-  const data = (await response.json()) as { success?: boolean };
-  return Boolean(data.success);
-}
 
 const oneLine = (value: string) => value.replace(/[\r\n]+/g, " ").trim();
 
@@ -28,12 +18,12 @@ export async function POST(request: Request) {
   }
   const data = parsed.data;
   if (data.website) return NextResponse.json({ message: "Received." });
-  if (!(await turnstileOk(data.turnstileToken))) {
+  if (!(await turnstileOk(data.turnstileToken, request.headers.get("cf-connecting-ip")))) {
     return NextResponse.json({ message: "The spam check failed. Please retry." }, { status: 400 });
   }
 
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.CAREERS_TO_EMAIL || site.email;
+  const to = process.env.CAREERS_TO_EMAIL || enquiryInbox();
   const from = process.env.RESEND_FROM || "";
   if (!key || !to || !from) {
     return NextResponse.json(
