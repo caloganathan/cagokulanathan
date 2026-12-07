@@ -59,7 +59,9 @@ Review regulatory pages on the first Monday of each quarter. Update `site.lastRe
 
 ## Before launch
 
-Confirm the brand lockup, legal name, domain, WhatsApp, email, booking link, headshot, real DOIs, the RNAi metric, the NABL wording, any employer names, and fee anchors. Do not invent them in code.
+Done (7 Dec 2026): domain `jkadvisory.co.in`, enquiry inbox (private), Resend sender, Turnstile spam check.
+
+Still to confirm: brand lockup, legal name, WhatsApp, public contact email (if any), booking link, headshot, real DOIs, the RNAi metric, the NABL wording, any employer names, and fee anchors. Do not invent them in code.
 
 Off-site, not in this repo: Google Business Profile as a service-area business in Coimbatore, Search Console, Bing Webmaster, and GA4 key events for `form_submit`, `whatsapp_click` and `booking_open`.
 
