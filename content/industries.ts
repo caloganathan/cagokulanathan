@@ -59,7 +59,7 @@ export const industries: Industry[] = [
       "FCO specification, CFU and QC support for biofertiliser makers, including new units in Tamil Nadu. Compliance help without a guaranteed approval.",
     h1: "Biofertiliser makers",
     answer:
-      "A biofertiliser has to meet the Fertiliser (Control) Order specification you print on the bag. We work with units on the process, the count, and the label. A 100 L PGPR production that improved plant salinity tolerance by 20% is an example from our founder's own work, not a figure you can put on your pack.",
+      "A biofertiliser has to meet the Fertiliser (Control) Order specification you print on the bag. We work with units on the process, the count, and the label. A 100 L PGPR production that improved plant salinity tolerance by 20% is an example from our team's own work, not a figure you can put on your pack.",
     points: [
       "Biofertiliser rules and biostimulant Schedule VI rules are not interchangeable.",
       "State-laboratory failures need a cause, not a retest on hope.",

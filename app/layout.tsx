@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: { default: "Agri-biologicals consultants in India", template: "%s" },
   description: site.promise,
   applicationName: site.brandName,
-  authors: [{ name: site.founder, url: "/about" }],
+  authors: [{ name: site.team, url: "/about" }],
   keywords: [
     "agri-biologicals consultant India",
     "biopesticide registration India",

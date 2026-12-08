@@ -213,7 +213,7 @@ export function ContactForm() {
         className="min-h-11 rounded-full bg-[var(--forest)] px-4 font-semibold text-white"
         disabled={status === "sending"}
       >
-        {status === "sending" ? "Sending" : "Send to Dr. Gokul"}
+        {status === "sending" ? "Sending" : "Send to the team"}
       </button>
       {message && status === "error" ? (
         <p role="alert" className="rounded-xl border border-[var(--line)] px-3 py-2 text-sm">

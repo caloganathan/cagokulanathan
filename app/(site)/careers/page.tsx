@@ -10,7 +10,7 @@ import { faqSchema, webPageSchema } from "@/lib/seo/schema";
 export const metadata = pageMetadata({
   title: "Work with us: agri-biologicals careers",
   description:
-    "Junior scientists, PhD holders, students and bio-organic agri enthusiasts: join a tiny founder-led team in Coimbatore. Apply in five minutes.",
+    "Junior scientists, PhD holders, students and bio-organic agri enthusiasts: join a small, experienced team in Coimbatore. Apply in five minutes.",
   path: "/careers",
 });
 
@@ -38,7 +38,7 @@ export default function CareersPage() {
             Every biological input that works in a farmer&apos;s field began as someone&apos;s curiosity at a bench or a fermenter. We are looking for the next people to carry that curiosity forward.
           </p>
           <p data-answer className="measure mt-4 text-[var(--muted)]">
-            JK Advisory is a tiny, founder-led agri-biologicals team in Coimbatore, Tamil Nadu. We welcome applications from junior scientists, PhD holders, undergraduate students and people with basic education and a genuine love for biological and organic agriculture. We have no fixed list of vacancies: we keep a talent circle and write to people when an engagement fits their skills.
+            JK Advisory is a small, experienced agri-biologicals team in Coimbatore, Tamil Nadu. We welcome applications from junior scientists, PhD holders, undergraduate students and people with basic education and a genuine love for biological and organic agriculture. We have no fixed list of vacancies: we keep a talent circle and write to people when an engagement fits their skills.
           </p>
           <a
             href="#apply"
@@ -88,7 +88,7 @@ export default function CareersPage() {
               Tell us who you are.
             </h2>
             <p className="mt-4 text-[#d7e6de]">
-              Five minutes, one form. Your application goes straight to the founder&apos;s inbox. We read every one and write back, even when the answer is &ldquo;not yet&rdquo;.
+              Five minutes, one form. Your application goes straight to the team&apos;s inbox. We read every one and write back, even when the answer is &ldquo;not yet&rdquo;.
             </p>
             <ol className="mt-8 space-y-4">
               {careerSteps.map(([title, text], index) => (

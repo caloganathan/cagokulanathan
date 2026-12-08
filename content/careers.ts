@@ -44,7 +44,7 @@ export const careerValues = [
   ["Curiosity first", "We would rather teach a method to someone who asks why than hire a certificate."],
   ["Honest data", "A result is what the batch did, not what the plan hoped. We value people who say so."],
   ["The farmer at the end", "Every protocol we write ends in someone's field or pond. That keeps the work grounded."],
-  ["Small team, real ownership", "You are never a ticket number. You see the problem through, with the founder alongside."],
+  ["Small team, real ownership", "You are never a ticket number. You see the problem through, with senior scientists alongside."],
 ] as const;
 
 export const careerSteps = [
@@ -58,7 +58,7 @@ export const careerFaqs: Faq[] = [
   {
     question: "Does JK Advisory have open positions?",
     answer:
-      "We are a tiny, founder-led agri-biologicals team in Coimbatore. We do not keep a standing list of vacancies. We keep a talent circle and write to people when an engagement needs their skills. Applying here puts you in that circle. It is not an offer of employment.",
+      "We are a small, experienced agri-biologicals team in Coimbatore. We do not keep a standing list of vacancies. We keep a talent circle and write to people when an engagement needs their skills. Applying here puts you in that circle. It is not an offer of employment.",
   },
   {
     question: "Can a fresher or final-year student apply?",

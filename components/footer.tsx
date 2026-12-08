@@ -12,10 +12,10 @@ export function Footer() {
         <div className="md:col-span-2">
           <p className="font-serif text-xl md:text-2xl">{site.brandName}</p>
           <p className="mt-2 text-[var(--muted)]">
-            {site.founder}, {site.title}. Based in {site.city}, {site.state}. A service-area practice across India.
+            {site.team}, {site.title}. Based in {site.city}, {site.state}. A service-area practice across India.
           </p>
           <p className="mt-3 text-sm text-[var(--muted)]">
-            {phd}. {iso}.
+            Team credentials: {phd}. {iso}.
           </p>
           {site.email ? (
             <p className="mt-3">

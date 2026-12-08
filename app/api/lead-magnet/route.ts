@@ -36,7 +36,7 @@ export async function POST(request: Request) {
       from,
       to: parsed.data.email,
       subject: magnet.title,
-      text: "The checklist is attached. It is general guidance, not an approval. — Dr. Gokulanathan A.",
+      text: "The checklist is attached. It is general guidance, not an approval. — The JK Advisory team",
       attachments: [{ filename: magnet.fileName, content: Buffer.from(pdf) }],
     });
   }

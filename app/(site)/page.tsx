@@ -20,7 +20,7 @@ import { waHref } from "@/lib/whatsapp";
 export const metadata = pageMetadata({
   title: "Agri-biologicals consultants in India",
   description:
-    "A founder-led agri-biologicals team in Coimbatore. We help bio-input companies fix fermentation, clear registration and commercialise.",
+    "An experienced agri-biologicals team in Coimbatore. We help bio-input companies fix fermentation, clear registration and commercialise.",
   path: "/",
 });
 
@@ -84,7 +84,7 @@ export default function HomePage() {
             A grower opens a pack of biologicals and trusts it with a whole season. We make sure that trust is earned — long before the product reaches the field.
           </p>
           <p data-answer className="measure mt-4 text-[var(--muted)]">
-            JK Advisory is a tiny, founder-led team of agri-biologicals specialists in Coimbatore, led by Dr. Gokulanathan A., a biotechnologist with 11+ years across fermentation plants, research labs and regulators in India and South Korea. We help biopesticide, biostimulant and biofertiliser companies fix production, clear registration in India and commercialise next-generation crop protection.
+            JK Advisory is a small, experienced team of agri-biologicals specialists in Coimbatore, with 11+ years across fermentation plants, research labs and regulators in India and South Korea. We help biopesticide, biostimulant and biofertiliser companies fix production, clear registration in India and commercialise next-generation crop protection.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <TrackedLink
@@ -202,12 +202,12 @@ export default function HomePage() {
 
       <section className="mx-auto grid max-w-6xl gap-8 px-4 py-6 md:grid-cols-[160px_1fr]">
         <div className="grid size-40 place-items-center rounded-full bg-[var(--forest)] font-serif text-2xl md:text-3xl text-[#f7f5ef]" aria-hidden>
-          GA
+          JK
         </div>
         <div>
           <h2 className="font-serif text-2xl md:text-3xl">A small team, by design</h2>
           <p className="measure mt-3 text-[var(--muted)]">
-            JK Advisory was founded by Dr. Gokulanathan A., a biotechnologist trained at Bharathiar University, Ph.D. 2015. For more than eleven years, including 2022–2025 in South Korea, he has worked across research benches and fermentation plants on the organisms that become biopesticides, biofertilisers and related biological inputs. He is a certified ISO 15189 internal auditor (2020), and we apply that quality-management discipline to agri-biologicals laboratories. We are a tiny, founder-driven team, so the founder is on your problem and the people who scope it are the people who do the work. No juniors, no hand-offs.
+            JK Advisory is a small, experienced team of biotechnologists. The team brings a Ph.D. in Biotechnology from Bharathiar University (2015) and more than eleven years, including 2022–2025 in South Korea, across research benches and fermentation plants on the organisms that become biopesticides, biofertilisers and related biological inputs. The team includes a certified ISO 15189 internal auditor (2020), and we apply that quality-management discipline to agri-biologicals laboratories. Because we stay small, the people who scope your problem are the people who do the work. No juniors, no hand-offs.
           </p>
           <Link className="mt-3 inline-block font-semibold text-[var(--link)]" href="/about">
             The longer story

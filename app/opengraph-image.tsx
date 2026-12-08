@@ -23,7 +23,7 @@ export default function OpenGraphImage() {
         <div style={{ fontSize: 68, lineHeight: 1.05, maxWidth: 900 }}>
           From strain to shelf.
         </div>
-        <div style={{ fontSize: 28 }}>Dr. Gokulanathan A. · Agri-biologicals</div>
+        <div style={{ fontSize: 28 }}>Experienced team · Agri-biologicals</div>
       </div>
     ),
     size,

@@ -6,9 +6,9 @@ import { pageMetadata } from "@/lib/seo/metadata";
 import { waHref, whatsappConfigured } from "@/lib/whatsapp";
 
 export const metadata = pageMetadata({
-  title: "Contact Dr. Gokul",
+  title: "Contact JK Advisory",
   description:
-    "Write to Dr. Gokulanathan in Coimbatore. Reply within 24 hours (IST). WhatsApp, email and booking when those channels are configured.",
+    "Write to the JK Advisory team in Coimbatore. Reply within 24 hours (IST). WhatsApp, email and booking when those channels are configured.",
   path: "/contact",
 });
 

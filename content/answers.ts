@@ -120,7 +120,7 @@ export const answers: AnswerEntry[] = [
     lead: "Increase CFU by finding where the count is lost, then changing that step. The loss is usually in the seed train, in oxygen transfer or pH during the run, at harvest, or in the days after packing. A higher number printed on the label, without a process change, fails the next state-laboratory draw. Media, aeration, agitation, dissolved oxygen and harvest timing are the levers. They are not a single setpoint we can text you.",
     paragraphs: [
       "Liquid biofertilisers also die in storage. A beautiful harvest count and a dead bottle at day 90 is a shelf-life problem, not a fermentation trophy. Measure both.",
-      "On PGPR, an approved example from our founder's work is 100 L production that improved plant salinity tolerance by 20%. That is one strain and one trial. It is not your specification.",
+      "On PGPR, an approved example from our team's work is 100 L production that improved plant salinity tolerance by 20%. That is one strain and one trial. It is not your specification.",
     ],
     sources: [],
     regulatory: false,
@@ -131,7 +131,7 @@ export const answers: AnswerEntry[] = [
     metaTitle: "How to stop fermenter foaming",
     metaDescription:
       "Foam in a biopesticide fermenter signals viscosity, aeration and media. Antifoam is a tool, not the diagnosis.",
-    lead: "Stop the foam by finding which variable is making it. In fungal biopesticide tanks, foam often arrives with viscosity during sporulation, and it tracks aeration rate and the media. Antifoam can knock the foam down and can also cut oxygen transfer or hurt the spore. Our founder, Dr. Gokulanathan, has resolved sporulation viscosity and foam issues in 200–1,000 L fermenters. The same change is not a recipe for every organism, and we will not invent a dose on a webpage.",
+    lead: "Stop the foam by finding which variable is making it. In fungal biopesticide tanks, foam often arrives with viscosity during sporulation, and it tracks aeration rate and the media. Antifoam can knock the foam down and can also cut oxygen transfer or hurt the spore. Our team has resolved sporulation viscosity and foam issues in 200–1,000 L fermenters. The same change is not a recipe for every organism, and we will not invent a dose on a webpage.",
     paragraphs: [
       "A foam sensor that only tells you to add chemical will train the plant to hide the problem. Log viscosity, rpm or airflow, and the time in the cycle. The pattern is the diagnosis.",
       "If the foam is actually a contaminant outgrowing your culture, antifoam makes the batch look calmer while the count gets worse. Plate the foam, do not only dose it.",
@@ -228,8 +228,8 @@ export const answers: AnswerEntry[] = [
     question: "How do controlled-release pheromone lures work?",
     metaTitle: "How controlled-release pheromone lures work",
     metaDescription:
-      "A wax or polymer matrix releases the pheromone over weeks. Longevity is a measurement. Our founder has scaled 500 kg of wax-matrix lures for ICT traps.",
-    lead: "A controlled-release lure holds the pheromone in a matrix, commonly wax or a polymer, so the active leaves over weeks rather than in the first hot afternoon. Load, matrix, temperature and how the dispenser is vented all change the curve. Longevity is a field measurement. Our founder, Dr. Gokulanathan, has scaled 500 kg of wax-matrix lures for ICT smart traps. On that work, trap sensitivity was 70%, and early-detection alerts improved by 40% across three port sites. Those figures belong to that system.",
+      "A wax or polymer matrix releases the pheromone over weeks. Longevity is a measurement. Our team has scaled 500 kg of wax-matrix lures for ICT traps.",
+    lead: "A controlled-release lure holds the pheromone in a matrix, commonly wax or a polymer, so the active leaves over weeks rather than in the first hot afternoon. Load, matrix, temperature and how the dispenser is vented all change the curve. Longevity is a field measurement. Our team has scaled 500 kg of wax-matrix lures for ICT smart traps. On that work, trap sensitivity was 70%, and early-detection alerts improved by 40% across three port sites. Those figures belong to that system.",
     paragraphs: [
       "Manufacturing scale is the part laboratory dips skip. A matrix that cannot be poured, cooled and packed at tens of kilograms is not a product yet.",
       "Whether a given lure needs an insecticides registration depends on the active, the claim and the current CIB&RC guideline. We check that guideline. We do not declare an exemption from a product brochure.",
@@ -343,8 +343,8 @@ export const answers: AnswerEntry[] = [
       "A Plant Health Check is a one- to two-day on-site fermentation diagnostic with a written report. The fee is quoted after a free 30-minute call.",
     lead: "A Plant Health Check is one to two days in your plant and a written report. It is how we look at low CFU, contamination, foam, viscosity, shelf life and a failed QC draw. You start with a free 30-minute call so we can tell you whether the visit is the right tool. The fee is quoted when we know the plant. It excludes GST, travel and any outside laboratory work. The report ranks causes. It does not sell you a fermenter.",
     paragraphs: [
-      "Our founder has resolved sporulation viscosity and foam in 200–1,000 L fermenters. If your failure is in that family, say so on the call. If it is a registration problem, the visit is the wrong product and we will point you to the dossier work instead.",
-      "The founder and the people who scope the problem are the people on your floor. We do not send a junior.",
+      "Our team has resolved sporulation viscosity and foam in 200–1,000 L fermenters. If your failure is in that family, say so on the call. If it is a registration problem, the visit is the wrong product and we will point you to the dossier work instead.",
+      "The people who scope the problem are the people on your floor. We do not send a junior.",
     ],
     sources: [],
     regulatory: false,
@@ -357,7 +357,7 @@ export const answers: AnswerEntry[] = [
       "A Korean registration does not authorise an Indian sale. Validate the technology and map the Indian file first.",
     lead: "Start with the technical question, not the distributor. Confirm the technology is real, decide what must be repeated in India, and map the regime: Schedule VI, CIB&RC, the biofertiliser specification, or the Coastal Aquaculture Authority. A Korean approval does not authorise an Indian sale. We scout, validate and support the technical side of a licence. Your counsel writes the contract.",
     paragraphs: [
-      "The approved example we can talk about is our founder's microbial feed additive against WSSV and AHPND in L. vannamei, field-validated and licensed to industry. Your asset needs its own file.",
+      "The approved example we can talk about is our team's microbial feed additive against WSSV and AHPND in L. vannamei, field-validated and licensed to industry. Your asset needs its own file.",
       "If the Indian partner's 'registration' is a provisional biostimulant certificate, treat it as invalid from 17 Jun 2025 and reprice the deal.",
     ],
     sources: [sources.agriwelfare, sources.ppqs, sources.caa, sources.pibBiostimulant],

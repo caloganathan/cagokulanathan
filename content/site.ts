@@ -1,7 +1,8 @@
 /**
  * Public site configuration.
  * Legal name, street address, map coordinates, GSTIN and profile URLs stay
- * blank until Dr. Gokul confirms them. Do not invent values.
+ * blank until the owner confirms them. Do not invent values.
+ * No individual is named on the public site: credentials are presented as the team's.
  * TODO(confirm): final brand lockup, legal name, domain, WhatsApp, email,
  * booking link, profile URLs, GSTIN, fee anchors.
  */
@@ -9,9 +10,9 @@ export const site = {
   brandName: "JK Advisory",
   legalName: "",
   domain: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  founder: "Dr. Gokulanathan A., Ph.D.",
-  founderShort: "Dr. Gokul",
-  title: "Founder & Principal Consultant — Agri-Biologicals & Crop Protection",
+  team: "The JK Advisory team",
+  teamShort: "JK Advisory team",
+  title: "Agri-Biologicals & Crop Protection Specialists",
   city: "Coimbatore",
   state: "Tamil Nadu",
   country: "IN",
@@ -45,7 +46,7 @@ export const site = {
   heroVariant: "v1" as const,
   tagline: "Every batch carries a farmer’s season.",
   promise:
-    "From strain to shelf — we are a founder-led agri-biologicals team helping bio-input companies scale production, clear regulation, and commercialise faster.",
+    "From strain to shelf — we are an experienced agri-biologicals team helping bio-input companies scale production, clear regulation, and commercialise faster.",
 };
 
 export const contentDate = "2026-10-27";

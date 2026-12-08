@@ -1,6 +1,6 @@
 # JK Advisory
 
-Solo website for Dr. Gokulanathan A., an agri-biologicals consultant in Coimbatore. The public copy is driven by `content/claims.ts`. Claims marked `confirm` are not rendered.
+Website for JK Advisory, an agri-biologicals consultancy in Coimbatore. No individual is named on the public site: experience and credentials are presented as the team's. The public copy is driven by `content/claims.ts`. Claims marked `confirm` are not rendered.
 
 ## Develop
 
@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Copy `.env.example` to `.env.local` before launch and fill only values Dr. Gokul has confirmed: site URL, contact email, WhatsApp business number, booking link, GA4 id, Turnstile keys, and a verified Resend sender.
+Copy `.env.example` to `.env.local` before launch and fill only values the owner has confirmed: site URL, contact email, WhatsApp business number, booking link, GA4 id, Turnstile keys, and a verified Resend sender.
 
 ## Checks
 
