@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "@/content/site";
 import { claimText } from "@/content/claims";
 import { GeneralDisclaimer } from "@/components/general-disclaimer";
+import { ProfileLinks } from "@/components/profile-links";
 
 export function Footer() {
   const iso = claimText("iso15189");
@@ -25,6 +26,7 @@ export function Footer() {
             </p>
           ) : null}
           {site.gstin ? <p className="mt-2 text-sm">GSTIN {site.gstin}</p> : null}
+          <ProfileLinks />
         </div>
         <div>
           <p className="font-semibold">Explore</p>

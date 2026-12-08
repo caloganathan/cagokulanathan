@@ -20,7 +20,7 @@ export default function PrivacyPage() {
       </p>
       <h2 className="mt-8 font-serif text-xl md:text-2xl">Who is responsible</h2>
       <p className="mt-2 text-[var(--muted)]">
-        {site.legalName || site.brandName}, {site.city}, {site.state}. The grievance contact is the same, through the contact form, until a separate email is published.
+        {site.brandName}, {site.city}, {site.state}. The grievance contact is the same, through the contact form, until a separate email is published.
       </p>
       <h2 className="mt-8 font-serif text-xl md:text-2xl">What we collect and why</h2>
       <p className="mt-2 text-[var(--muted)]">
