@@ -11,6 +11,6 @@ export function GET() {
   const answerText = answers
     .map((answer) => [`# ${answer.question}`, answer.lead, "", ...answer.paragraphs, ""].join("\n"))
     .join("\n");
-  const body = `${site.brandName}\n${site.founder}\n${site.promise}\nLast reviewed ${site.lastReviewedRegulatory}\n\n${serviceText}\n${answerText}`;
+  const body = `${site.brandName}\n${site.team}\n${site.promise}\nLast reviewed ${site.lastReviewedRegulatory}\n\n${serviceText}\n${answerText}`;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

@@ -4,7 +4,7 @@ export const homeFaqs: Faq[] = [
   {
     question: "What is JK Advisory?",
     answer:
-      "JK Advisory is a founder-led agri-biologicals consultancy in Coimbatore, Tamil Nadu, run by Dr. Gokulanathan A. and a tiny team. We help biopesticide, biostimulant, biofertiliser and aquaculture-input companies across India fix production, prepare registration dossiers and commercialise. Registration decisions rest with the regulator.",
+      "JK Advisory is an agri-biologicals consultancy in Coimbatore, Tamil Nadu, run by a small, experienced team. We help biopesticide, biostimulant, biofertiliser and aquaculture-input companies across India fix production, prepare registration dossiers and commercialise. Registration decisions rest with the regulator.",
   },
   {
     question: "What happened to biostimulant provisional registrations in India in 2025?",
@@ -44,6 +44,6 @@ export const homeFaqs: Faq[] = [
   {
     question: "Who does the work?",
     answer:
-      "Our founder, Dr. Gokulanathan A., with a tiny team. We are founder-driven: the people who scope your problem are the ones who do the work. You never get handed to a sales desk or a junior assigned later. An NDA is available before you share process detail.",
+      "A small, experienced team with a Ph.D. in Biotechnology, 11+ years in agri and molecular biotechnology and ISO 15189 internal-audit certification behind it. The people who scope your problem are the ones who do the work. You never get handed to a sales desk or a junior assigned later. An NDA is available before you share process detail.",
   },
 ];

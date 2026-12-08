@@ -62,7 +62,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
           ]}
         />
         <p className="mt-4 text-sm text-[var(--muted)]">
-          {insight.dateLabel} · {minutes} min read · {site.founderShort}
+          {insight.dateLabel} · {minutes} min read · {site.teamShort}
           {insight.regulatory ? ` · Last reviewed ${site.lastReviewedRegulatory}` : ""}
         </p>
         <h1 className="mt-2 font-serif text-3xl md:text-4xl leading-tight">{insight.title}</h1>
@@ -71,7 +71,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
           <Body />
         </div>
         <aside className="measure mt-10 rounded-3xl bg-[var(--mist)] p-5">
-          <p className="font-semibold">{site.founder}</p>
+          <p className="font-semibold">{site.team}</p>
           <p className="text-sm text-[var(--muted)]">{site.title}. Coimbatore. You speak to the scientists, not to a desk.</p>
           <Link className="text-[var(--link)]" href="/about">
             About

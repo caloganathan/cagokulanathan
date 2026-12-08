@@ -16,7 +16,7 @@ export default function EngagementPage() {
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Engagement models", path: "/engagement-models" }]} />
       <h1 className="mt-4 font-serif text-3xl md:text-4xl">How to work with us</h1>
       <p className="mt-4 text-[var(--muted)]">
-        Fees are quoted in INR after the first call, once the scope is clear. You speak to the founder on the first call.
+        Fees are quoted in INR after the first call, once the scope is clear. You speak to a senior scientist on the first call.
       </p>
       <div className="mt-6 overflow-x-auto">
         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">

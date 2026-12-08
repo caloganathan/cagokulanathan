@@ -49,7 +49,7 @@ export default async function AnswerPage({ params }: { params: Promise<{ slug: s
         ]}
       />
       <p className="mt-4 text-sm text-[var(--muted)]">
-        {site.founderShort} · Last reviewed {site.lastReviewedRegulatory}
+        {site.teamShort} · Last reviewed {site.lastReviewedRegulatory}
       </p>
       <h1 className="mt-2 font-serif text-2xl md:text-3xl leading-tight">{answer.question}</h1>
       <p data-answer className="mt-4 text-lg text-[var(--muted)]">

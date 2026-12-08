@@ -65,7 +65,7 @@ export const insights: InsightMeta[] = [
     metaTitle: "Foam, viscosity and low spore yield",
     metaDescription:
       "How foam and viscosity show up in entomopathogenic fungal fermentation, and what to instrument before you add more antifoam.",
-    dek: "Our founder has resolved sporulation viscosity and foam in 200–1,000 L fermenters. The method is a diagnosis, not a dose.",
+    dek: "Our team has resolved sporulation viscosity and foam in 200–1,000 L fermenters. The method is a diagnosis, not a dose.",
     dateLabel: "27 Oct 2026",
     dateIso: "2026-10-27",
     regulatory: false,

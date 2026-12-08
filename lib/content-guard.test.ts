@@ -49,6 +49,9 @@ describe("content guard", () => {
       "T. Stanes",
       "Hanbang",
       "guaranteed registration",
+      "Gokul",
+      "Dr. G",
+      "#person",
     ];
     const files = walk(process.cwd()).filter((file) => !file.endsWith(`${path.sep}claims.ts`) && !file.endsWith("content-guard.test.ts"));
     const hits = files.flatMap((file) => {

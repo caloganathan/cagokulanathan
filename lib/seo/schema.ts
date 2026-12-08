@@ -1,4 +1,3 @@
-import { claimText } from "@/content/claims";
 import { site, absoluteUrl } from "@/content/site";
 
 const expertise = [
@@ -14,8 +13,6 @@ const expertise = [
 
 export function organizationSchema() {
   const sameAs = [site.linkedin, site.orcid, site.googleScholar, site.researchGate].filter(Boolean);
-  const credential = claimText("iso15189");
-  const alumni = claimText("phd");
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -44,7 +41,6 @@ export function organizationSchema() {
           addressRegion: site.state,
           addressCountry: site.country,
         },
-        founder: { "@id": `${absoluteUrl("/about")}#person` },
         ...(sameAs.length ? { sameAs } : {}),
         ...(site.email || site.whatsappE164
           ? {
@@ -60,36 +56,6 @@ export function organizationSchema() {
               ],
             }
           : {}),
-      },
-      {
-        "@type": "Person",
-        "@id": `${absoluteUrl("/about")}#person`,
-        name: site.founder,
-        jobTitle: site.title,
-        url: absoluteUrl("/about"),
-        worksFor: { "@id": `${absoluteUrl("/")}#org` },
-        homeLocation: {
-          "@type": "Place",
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: site.city,
-            addressRegion: site.state,
-            addressCountry: site.country,
-          },
-        },
-        knowsAbout: expertise,
-        ...(alumni
-          ? { alumniOf: { "@type": "CollegeOrUniversity", name: "Bharathiar University" } }
-          : {}),
-        ...(credential
-          ? {
-              hasCredential: {
-                "@type": "EducationalOccupationalCredential",
-                name: credential,
-              },
-            }
-          : {}),
-        ...(sameAs.length ? { sameAs } : {}),
       },
     ],
   };
@@ -164,7 +130,7 @@ export function articleSchema(input: {
     dateModified: input.dateIso,
     inLanguage: "en-IN",
     mainEntityOfPage: absoluteUrl(input.path),
-    author: { "@id": `${absoluteUrl("/about")}#person` },
+    author: { "@id": `${absoluteUrl("/")}#org` },
     publisher: { "@id": `${absoluteUrl("/")}#org` },
   };
 }

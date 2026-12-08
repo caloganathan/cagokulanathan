@@ -335,7 +335,7 @@ export const services: Service[] = [
       {
         question: "Which organisms do you cover?",
         answer:
-          "Typical biofertiliser and PGPR organisms, including our founder's work on 100 L PGPR production. The specification still has to match the organism named on your bag.",
+          "Typical biofertiliser and PGPR organisms, including our team's work on 100 L PGPR production. The specification still has to match the organism named on your bag.",
       },
     ],
     relatedInsightSlugs: ["qc-lab-biologicals-plant", "trichoderma-pseudomonas-contamination"],
@@ -351,7 +351,7 @@ export const services: Service[] = [
     metaDescription:
       "On-site help for low CFU, contamination, foam, viscosity and shelf life in Trichoderma, Bacillus, Beauveria and other biologicals plants.",
     answer:
-      "We troubleshoot fermentation for Trichoderma, Pseudomonas, Bacillus, Beauveria, Metarhizium, PGPR and other biologicals. The usual failures are low CFU or spore counts, contamination, foam, viscosity, a short shelf life, and a process that worked in a flask and failed in the tank. More in-house fermentation capacity in India means more of these failures. Our founder, Dr. Gokulanathan, has resolved sporulation viscosity and foam issues in 200–1,000 L fermenters.",
+      "We troubleshoot fermentation for Trichoderma, Pseudomonas, Bacillus, Beauveria, Metarhizium, PGPR and other biologicals. The usual failures are low CFU or spore counts, contamination, foam, viscosity, a short shelf life, and a process that worked in a flask and failed in the tank. More in-house fermentation capacity in India means more of these failures. Our team has resolved sporulation viscosity and foam issues in 200–1,000 L fermenters.",
     problemLine: "The flask worked. The tank does not.",
     outcomes: [
       "A written plant diagnostic, not a generic SOP pack",
@@ -401,7 +401,7 @@ export const services: Service[] = [
       {
         question: "How do I stop foaming in a biopesticide fermenter?",
         answer:
-          "Foam is a process signal. It often tracks viscosity, aeration rate and media composition during fungal sporulation. Antifoam can be part of the fix and can also hurt oxygen transfer or the spore. We look at the 200–1,000 L window, where our founder has resolved sporulation viscosity and foam, before we recommend a chemical.",
+          "Foam is a process signal. It often tracks viscosity, aeration rate and media composition during fungal sporulation. Antifoam can be part of the fix and can also hurt oxygen transfer or the spore. We look at the 200–1,000 L window, where our team has resolved sporulation viscosity and foam, before we recommend a chemical.",
       },
       {
         question: "Should I use solid-state or submerged fermentation?",
@@ -416,7 +416,7 @@ export const services: Service[] = [
       {
         question: "Do you stay for the trial batches?",
         answer:
-          "On a project, yes. We are a tiny, founder-led team, so the person who saw the fermenter writes the change and stands there when it is run. It is not handed to a junior.",
+          "On a project, yes. We are a small, experienced team, so the person who saw the fermenter writes the change and stands there when it is run. It is not handed to a junior.",
       },
     ],
     relatedInsightSlugs: [
@@ -436,7 +436,7 @@ export const services: Service[] = [
     metaDescription:
       "QC lab design, test SOPs and quality-system support for biologicals plants preparing for ISO/IEC 17025.",
     answer:
-      "We set up and tighten QC for biologicals plants: lab layout, the equipment list, and SOPs for CFU, purity, contaminants, moisture and shelf life. We also prepare the quality system for NABL accreditation under ISO/IEC 17025, including internal audit and help closing non-conformities. Our founder, Dr. Gokulanathan, is a certified ISO 15189 internal auditor, and we apply that auditor's discipline to agri-biologicals labs.",
+      "We set up and tighten QC for biologicals plants: lab layout, the equipment list, and SOPs for CFU, purity, contaminants, moisture and shelf life. We also prepare the quality system for NABL accreditation under ISO/IEC 17025, including internal audit and help closing non-conformities. Our team includes a certified ISO 15189 internal auditor, and we apply that auditor's discipline to agri-biologicals labs.",
     problemLine: "The plant is scaling faster than the lab that is supposed to release it.",
     outcomes: [
       "A lab list matched to the tests you must release on",
@@ -504,7 +504,7 @@ export const services: Service[] = [
     metaDescription:
       "Controlled-release pheromone lures, field-longevity tests and trap-sensor protocols. South Indian coconut and plantation IPM, stated as applications.",
     answer:
-      "We design controlled-release pheromone lures and the tests around them: wax or polymer matrices, field longevity, trap-sensor calibration, deployment design and lure manufacturing scale-up. Our founder, Dr. Gokulanathan, has scaled 500 kg of wax-matrix lures for ICT smart traps, with 70% trap sensitivity and a 40% improvement in early-detection alerts across three port sites. Coconut, tea, coffee, arecanut and horticulture in South India are application areas for this work. They are not results we are claiming for those crops.",
+      "We design controlled-release pheromone lures and the tests around them: wax or polymer matrices, field longevity, trap-sensor calibration, deployment design and lure manufacturing scale-up. Our team has scaled 500 kg of wax-matrix lures for ICT smart traps, with 70% trap sensitivity and a 40% improvement in early-detection alerts across three port sites. Coconut, tea, coffee, arecanut and horticulture in South India are application areas for this work. They are not results we are claiming for those crops.",
     problemLine: "The trap hardware is ready. The lure does not last, or the alert is late.",
     outcomes: [
       "A matrix chosen for the release window you need",
@@ -576,7 +576,7 @@ export const services: Service[] = [
     metaDescription:
       "Strain, scale-up and CAA certificate-of-compliance support for shrimp probiotics and feed additives. The Authority decides, not the consultant.",
     answer:
-      "Under Rule 18(3) of the Coastal Aquaculture Authority Rules, 2024, aquaculture inputs such as probiotics are not to be made available or used in coastal aquaculture without certification from the Authority, unless the Authority has exempted them. We help shrimp-input makers and importers with strain selection, production scale-up, the technical side of the certificate-of-compliance file, and antibiotic-free QA. Our founder, Dr. Gokulanathan, has developed and field-validated a microbial feed additive against WSSV and AHPND in L. vannamei, and it was licensed to industry. A CAA certificate is the Authority's decision.",
+      "Under Rule 18(3) of the Coastal Aquaculture Authority Rules, 2024, aquaculture inputs such as probiotics are not to be made available or used in coastal aquaculture without certification from the Authority, unless the Authority has exempted them. We help shrimp-input makers and importers with strain selection, production scale-up, the technical side of the certificate-of-compliance file, and antibiotic-free QA. Our team has developed and field-validated a microbial feed additive against WSSV and AHPND in L. vannamei, and it was licensed to industry. A CAA certificate is the Authority's decision.",
     problemLine: "The product is in the water before the certificate is.",
     outcomes: [
       "A strain and process story the file can defend",
@@ -624,7 +624,7 @@ export const services: Service[] = [
       {
         question: "What proof do you bring to this work?",
         answer:
-          "Our founder, Dr. Gokulanathan, developed and field-validated a microbial feed additive against WSSV and AHPND in L. vannamei, and licensed it to industry. Your strain still needs its own data.",
+          "Our team developed and field-validated a microbial feed additive against WSSV and AHPND in L. vannamei, and licensed it to industry. Your strain still needs its own data.",
       },
       {
         question: "Do you work with importers?",
@@ -791,7 +791,7 @@ export const services: Service[] = [
     metaDescription:
       "Technical scouting, validation and licensing support for Korean and Indian agri-biotech teams, plus a local trial and registration roadmap.",
     answer:
-      "We help Korean biotech firms entering India, and Indian firms licensing Korean or other technologies. The work is technical: scouting, validation, the technical side of licensing, and a local trial and registration roadmap. Legal paperwork stays with your counsel. Our founder, Dr. Gokulanathan, has field-validated a microbial feed additive against WSSV and AHPND in L. vannamei and licensed it to industry. We do not publish an employer name or dates from his Korea years until that wording is confirmed.",
+      "We help Korean biotech firms entering India, and Indian firms licensing Korean or other technologies. The work is technical: scouting, validation, the technical side of licensing, and a local trial and registration roadmap. Legal paperwork stays with your counsel. Our team has field-validated a microbial feed additive against WSSV and AHPND in L. vannamei and licensed it to industry. We do not publish an employer name or dates from the team's work in South Korea until that wording is confirmed.",
     problemLine: "The technology works in one country. India still needs a trial and a legal product.",
     outcomes: [
       "A technical view of whether the technology is real",
