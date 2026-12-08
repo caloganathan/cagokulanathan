@@ -35,6 +35,7 @@ export const site = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
   mapEmbedUrl: process.env.NEXT_PUBLIC_MAP_EMBED_URL ?? "",
   calendlyUrl: process.env.NEXT_PUBLIC_CALENDLY_URL ?? "",
+  // Profile URLs: blank renders a placeholder icon in the footer (components/profile-links.tsx).
   linkedin: "",
   orcid: "",
   googleScholar: "",
